@@ -1,0 +1,45 @@
+# 🔹 Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔹 Virtual environment
+venv/
+env/
+ENV/
+
+# 🔹 Dataset files (optional - keep if large)
+*.csv
+*.xlsx
+
+# 🔹 Model files
+*.pkl
+*.joblib
+
+# 🔹 Logs
+*.log
+
+# 🔹 OS files
+.DS_Store
+Thumbs.db
+
+# 🔹 IDE files
+.vscode/
+.idea/
+
+# 🔹 Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# 🔹 Temporary files
+*.tmp
+*.bak
+
+# 🔹 Gradio cache (important)
+.gradio/
+
+# 🔹 Environment variables
+.env
+
+# 🔹 Plotly temp (if generated)
+*.html
